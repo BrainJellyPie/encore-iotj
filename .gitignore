@@ -1,0 +1,11 @@
+# data sets, trained models, results, and figures are made by the scripts
+/data/
+/results/
+/figures/*.pdf
+/figures/figure_data.json
+/jobs_*.txt
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
